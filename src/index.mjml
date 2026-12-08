@@ -1,0 +1,55 @@
+<mjml>
+  <mj-head>
+    <mj-title>Email template</mj-title>
+    <mj-preview>Preview text</mj-preview>
+
+    <mj-include path="./styles/lib/mj-class-helper-reset.mjml" />
+    <mj-include path="./styles/lib/mj-class-helper-padding.mjml" />
+    <mj-include path="./styles/lib/mj-class-helper-text-styles.mjml" />
+    <mj-include path="./styles/mj-class-user.mjml" />
+
+    <mj-breakpoint width="599px" />
+
+    <mj-include path="./styles/media-queries.css" type="css" />
+    <mj-include
+      path="./styles/lib/css-class-helper-padding.css"
+      type="css"
+      css-inline="inline"
+    />
+    <mj-include
+      path="./styles/lib/css-class-helper-margin.css"
+      type="css"
+      css-inline="inline"
+    />
+    <mj-include
+      path="./styles/lib/css-class-helper-text-styles.css"
+      type="css"
+      css-inline="inline"
+    />
+    <mj-include
+      path="./styles/css-class-user.css"
+      type="css"
+      css-inline="inline"
+    />
+    <mj-include
+      path="./styles/components/mj-list.css"
+      type="css"
+      css-inline="inline"
+    />
+  </mj-head>
+
+  <mj-body background-color="#EEEAEA">
+    <mj-include path="./styles/components/mso-sup.mjml" />
+    <mj-include path="./partials/header.mjml" />
+
+    <mj-section css-class="mq-container">
+      <mj-column>
+        <mj-text css-class="text-center" mj-class="fs-16 lh-20 fc-copy">
+          Hello {{firstName}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-include path="./partials/footer.mjml" />
+  </mj-body>
+</mjml>

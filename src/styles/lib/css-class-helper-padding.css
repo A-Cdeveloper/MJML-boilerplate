@@ -1,0 +1,3 @@
+/* Utility padding — css-class (dopunjuje mj-class padding) */
+.px-24 { padding-left: 24px !important; padding-right: 24px !important; }
+.py-16 { padding-top: 16px !important; padding-bottom: 16px !important; }

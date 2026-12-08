@@ -1,0 +1,5 @@
+<mj-attributes>
+  <mj-class name="fc-brand" color="#DFA426" />
+  <mj-class name="fw-bold" font-weight="bold" />
+  <mj-button background-color="#DFA426" color="#ffffff" border-radius="6px" />
+</mj-attributes>

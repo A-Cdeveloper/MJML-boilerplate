@@ -1,0 +1,10 @@
+@media only screen and (max-width: 599px) {
+  .mq-container {
+    width: 100% !important;
+  }
+  .mq-hide-mobile {
+    display: none !important;
+    max-height: 0 !important;
+    overflow: hidden !important;
+  }
+}

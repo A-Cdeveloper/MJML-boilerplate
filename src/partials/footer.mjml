@@ -1,0 +1,20 @@
+<mj-section background-color="#1e293b" padding="16px">
+  <mj-column>
+    <mj-social align="center" icon-size="24px" color="#ffffff">
+      <mj-social-element
+        href="https://facebook.com/"
+        src="https://img.icons8.com/ios-filled/50/1877F2/facebook-new.png"
+        alt="Facebook"
+        icon-size="24px"
+        background-color="transparent"
+        >Facebook</mj-social-element
+      >
+      <mj-social-element name="instagram" href="https://instagram.com/" />
+      <mj-social-element name="linkedin" href="https://linkedin.com/" />
+    </mj-social>
+
+    <mj-text align="center" color="#ffffff" font-size="18px">
+      FOOTER / Logo
+    </mj-text>
+  </mj-column>
+</mj-section>
